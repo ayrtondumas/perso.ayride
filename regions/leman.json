@@ -1,0 +1,60 @@
+{
+  "id": "leman",
+  "name": "Léman",
+  "bbox": {
+    "south": 46.3,
+    "west": 6.45,
+    "north": 46.56,
+    "east": 6.98
+  },
+  "zoom": 13,
+  "metersPerPixel": 20,
+  "waterLevel": 372,
+  "waterTolerance": 1.5,
+  "bathymetry": "synthetic",
+  "shelfSlope": 0.12,
+  "maxDepth": 300,
+  "routeClearance": 200,
+  "routeMode": "shore",
+  "shoreOffset": 75,
+  "shoreLanding": 25,
+  "route": [
+    [
+      46.515,
+      6.593
+    ],
+    [
+      46.3985,
+      6.918
+    ]
+  ],
+  "start": "Vidy",
+  "end": "Villeneuve",
+  "swellScale": 0.7,
+  "windDir": [
+    0.8,
+    -0.6
+  ],
+  "attribution": "Terrain: Mapzen Terrain Tiles on AWS Open Data \u00b7 EU-DEM \u00a9 Copernicus, SRTM (NASA), GMTED2010 & ETOPO1 (NOAA)",
+  "imagery": {
+    "sources": [
+      "swissimage",
+      "s2cloudless"
+    ],
+    "overview": {
+      "zoom": 13,
+      "metersPerPixel": 20
+    },
+    "detail": {
+      "zoom": 15,
+      "metersPerPixel": 3,
+      "corridor": 2000
+    }
+  },
+  "osm": {
+    "corridor": 2000,
+    "maxTrees": 60000,
+    "treeDensity": 0.015,
+    "cellDegrees": 0.05
+  }
+}

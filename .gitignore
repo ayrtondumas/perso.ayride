@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+.cache
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+infra/build/
+CLAUDE.local.md
