@@ -1,6 +1,6 @@
 # Shared with perso.athlete: Strava allows a single application per account.
 locals {
-  strava_parameters = "/athlete/strava"
+  strava_parameters = "/clients/strava"
 }
 
 data "aws_apigatewayv2_api" "ayride" {

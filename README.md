@@ -16,7 +16,7 @@ aws-vault exec perso -- node scripts/upload-bakes.mjs ayride-site-<account_id>
 
 Riders connect their own Strava account from Settings, and finished rides upload to it. `api/` is a small Lambda that holds the Strava application's secret, trades login codes and renews tokens. It stores nothing: tokens stay in the rider's browser.
 
-The Strava application is shared with `perso.athlete` (`/athlete/strava/*` in SSM), with `tonton.company` as its callback domain.
+The Strava application is shared with `perso.athlete` (`/clients/strava/*` in SSM), with `tonton.company` as its callback domain.
 
 ## Run
 

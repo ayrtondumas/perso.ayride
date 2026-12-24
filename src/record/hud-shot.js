@@ -105,6 +105,7 @@ function drawText(ctx,node,cs,o){
   if(cs.textTransform==="uppercase")text=text.toUpperCase();
   ctx.font=`${cs.fontStyle} ${cs.fontWeight} ${px(cs.fontSize)*o.scale}px ${cs.fontFamily}`;
   ctx.letterSpacing=px(cs.letterSpacing)*o.scale+"px";
+  ctx.wordSpacing=px(cs.wordSpacing)*o.scale+"px";
   ctx.fillStyle=cs.color;ctx.textBaseline="alphabetic";ctx.textAlign="left";
   const lines=rects.length>1?wrapLines(text,rects.map(r=>r.width*o.scale),s=>ctx.measureText(s).width):[text];
   rects.forEach((r,i)=>{
