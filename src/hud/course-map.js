@@ -28,7 +28,7 @@ export function createCourseMap({canvas,onPick}){
   function drawBackground(){
     const {w,h,dpr}=size();
     bgx.setTransform(dpr,0,0,dpr,0,0);
-    bgx.fillStyle="#1b2a33";bgx.fillRect(0,0,w,h);
+    bgx.fillStyle="#2a1f33";bgx.fillRect(0,0,w,h);
     bgx.save();
     bgx.translate(w/2,h/2);bgx.scale(view.k,view.k);bgx.translate(-view.cx,-view.cz);
     for(const im of course.images)bgx.drawImage(im.image,im.rect[0],im.rect[1],im.rect[2],im.rect[3]);
